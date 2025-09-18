@@ -3,8 +3,7 @@ module.exports = function (api) {
   return {
     presets: ['babel-preset-expo'],
     plugins: [
-      '@babel/plugin-transform-modules-commonjs',
-      '@babel/plugin-transform-flow-strip-types',  // For RN Flow types
+      '@babel/plugin-transform-flow-strip-types',  // Keep if using Flow types
     ],
   };
 };
